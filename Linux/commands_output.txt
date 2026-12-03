@@ -1,0 +1,60 @@
+===== HOME DIRECTORY CONTENTS =====
+total 80
+drwxr-x--- 10 prisha prisha 4096 Dec  3 04:41 .
+drwxr-xr-x  3 root   root   4096 Sep 26 10:59 ..
+-rw-------  1 prisha prisha 6866 Dec  2 18:17 .bash_history
+-rw-r--r--  1 prisha prisha  220 Sep 26 10:59 .bash_logout
+-rw-r--r--  1 prisha prisha 3771 Sep 26 10:59 .bashrc
+drwxr-x---  4 prisha prisha 4096 Sep 26 11:02 .cache
+drwxr-x---  4 prisha prisha 4096 Oct 29 04:52 .config
+-rw-r--r--  1 prisha prisha   93 Nov 21 11:31 .gitconfig
+-rw-------  1 prisha prisha   20 Nov 21 15:58 .lesshst
+drwx------  3 prisha prisha 4096 Nov  5 10:05 .local
+-rw-rw-r--  1 prisha prisha    0 Dec  3 03:48 .motd_shown
+-rw-r--r--  1 prisha prisha  807 Sep 26 10:59 .profile
+drwxr-xr-x  8 prisha prisha 4096 Dec  3 04:44 DeveloperPortfolio
+drwxr-xr-x  2 prisha prisha 4096 Nov  5 13:42 cse103_backups
+drwxr-xr-x  4 prisha prisha 4096 Nov 21 11:35 cse103_lab
+drwxr-xr-x  3 prisha prisha 4096 Dec  3 04:24 developer-portfolio
+drwxr-xr-x  2 prisha prisha 4096 Sep 26 11:07 practice
+-rwxr-xr-x  1 prisha prisha  790 Nov  5 13:42 script4_backup.sh
+-rwxr-xr-x  1 prisha prisha  550 Nov  5 13:46 script5_organizer.sh
+-rwxr-xr-x  1 prisha prisha  748 Nov  5 13:50 script6_sysreport.sh
+
+===== RUNNING PROCESSES =====
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.1  24704 15336 ?        Ss   03:48   0:01 /usr/lib/systemd/systemd --system --deserialize=117
+root           2  0.0  0.0   3180  2204 hvc0     Sl+  03:48   0:00 /init
+root           6  0.0  0.0   3212  2140 hvc0     Sl+  03:48   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          43  0.0  0.1  50400 16960 ?        S<s  03:48   0:00 /usr/lib/systemd/systemd-journald
+systemd+      75  0.0  0.1  22416 14496 ?        Ss   03:48   0:00 /usr/lib/systemd/systemd-resolved
+root          83  0.0  0.1  35568 12536 ?        Ss   03:48   0:00 /usr/lib/systemd/systemd-udevd
+root         103  0.0  0.0   2888  1948 ?        Ss   03:48   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root         104  0.0  0.0   4472  3080 ?        Ss   03:48   0:00 /usr/sbin/cron -f -P
+message+     105  0.0  0.0   9060  5780 ?        Ss   03:48   0:00 @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+
+===== DISK USAGE =====
+Filesystem      Size  Used Avail Use% Mounted on
+none            5.8G     0  5.8G   0% /usr/lib/modules/6.18.33.2-microsoft-standard-WSL2
+none            5.8G  4.0K  5.8G   1% /mnt/wsl
+drivers         953G  123G  830G  13% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.8G  954G   1% /
+none            5.8G   44K  5.8G   1% /mnt/wslg
+none            5.8G     0  5.8G   0% /usr/lib/wsl/lib
+rootfs          5.8G  2.8M  5.8G   1% /init
+none            5.8G  584K  5.8G   1% /run
+none            5.8G     0  5.8G   0% /run/lock
+none            5.8G     0  5.8G   0% /run/shm
+none            5.8G   80K  5.8G   1% /mnt/wslg/versions.txt
+none            5.8G   80K  5.8G   1% /mnt/wslg/doc
+C:\             953G  123G  830G  13% /mnt/c
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           5.8G     0  5.8G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           1.2G   12K  1.2G   1% /run/user/1000
+
+===== MEMORY USAGE =====
+               total        used        free      shared  buff/cache   available
+Mem:            11Gi       691Mi        10Gi       3.6Mi       345Mi        10Gi
+Swap:          3.0Gi          0B       3.0Gi
