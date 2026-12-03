@@ -1,0 +1,24 @@
+==========================================
+       SYSTEM INFORMATION REPORT
+==========================================
+Name: Prisha Jaggi
+Roll Number: 2601730271
+Date: Thu Dec  3 04:56:38 UTC 2026
+
+--------------- CPU DETAILS --------------
+CPU Model: Intel(R) Core(TM) i7-14650HX
+CPU Cores: 12
+
+--------------- MEMORY DETAILS -----------
+Total Memory: 11Gi
+Used Memory: 698Mi
+
+--------------- TOP 3 PROCESSES ----------
+    PID COMMAND         %CPU
+      1 systemd          0.0
+     83 systemd-udevd    0.0
+  13231 bash             0.0
+
+==========================================
+Report generated successfully.
+==========================================
