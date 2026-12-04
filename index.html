@@ -1,0 +1,333 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Prisha Jaggi's developer portfolio, projects, technical skills and learning journey.">
+    <title>Prisha Jaggi | Developer Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f7fa;
+            color: #263238;
+            line-height: 1.7;
+        }
+
+        header {
+            background: #172b4d;
+            color: white;
+            padding: 55px 10%;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 8px;
+        }
+
+        header p {
+            color: #d5deeb;
+        }
+
+        nav {
+            background: #ffffff;
+            padding: 15px 10%;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 22px;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        nav a {
+            color: #172b4d;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 0.95rem;
+        }
+
+        nav a:hover {
+            color: #3973c6;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 35px auto;
+            padding: 0 22px;
+        }
+
+        section {
+            background: white;
+            padding: 28px;
+            margin-bottom: 25px;
+            border-radius: 10px;
+            border: 1px solid #e5eaf0;
+        }
+
+        h2 {
+            color: #172b4d;
+            margin-bottom: 16px;
+            font-size: 1.5rem;
+        }
+
+        h3 {
+            color: #263f63;
+            margin-bottom: 8px;
+        }
+
+        .project {
+            padding: 17px 0;
+            border-bottom: 1px solid #e8edf2;
+        }
+
+        .project:last-child {
+            border-bottom: none;
+        }
+
+        a {
+            color: #2864ad;
+        }
+
+        .project a {
+            display: inline-block;
+            margin-top: 7px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border: 1px solid #e1e7ee;
+        }
+
+        th {
+            background: #edf2f8;
+            color: #172b4d;
+        }
+
+        .status {
+            color: #52677e;
+        }
+
+        .contact-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        footer {
+            text-align: center;
+            background: #172b4d;
+            color: #d5deeb;
+            padding: 20px;
+            margin-top: 35px;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                padding: 40px 7%;
+            }
+
+            header h1 {
+                font-size: 2rem;
+            }
+
+            nav {
+                padding: 15px 7%;
+                gap: 14px;
+            }
+
+            section {
+                padding: 21px;
+            }
+
+            table {
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Prisha Jaggi</h1>
+        <p>B.Tech CSE — Artificial Intelligence &amp; Machine Learning</p>
+        <p>K.R. Mangalam University | Batch 2026–2030 | First-Year Student</p>
+    </header>
+
+    <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#progress">Progress</a>
+        <a href="#roadmap">Roadmap</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+
+        <section id="about">
+            <h2>About Me</h2>
+            <p>
+                I'm a first-year Computer Science Engineering student specialising
+                in Artificial Intelligence and Machine Learning at K.R. Mangalam
+                University. I'm building my foundations in Python, web development,
+                Linux and Git while exploring practical software development.
+                I'm particularly interested in AI/ML, open-source contributions
+                and creating projects that solve real-world problems.
+            </p>
+        </section>
+
+        <section id="projects">
+            <h2>Projects &amp; Repositories</h2>
+
+            <div class="project">
+                <h3>DeveloperPortfolio</h3>
+                <p>
+                    A collection of practical work involving Linux, Bash scripting,
+                    GitHub, REST APIs, JSON and web development.
+                </p>
+                <a href="https://github.com/prishajaggi/DeveloperPortfolio"
+                   target="_blank" rel="noopener noreferrer">View GitHub Repository</a>
+            </div>
+
+            <div class="project">
+                <h3>CSE103 Lab Repository</h3>
+                <p>
+                    Coursework and practical exercises covering Linux commands,
+                    Git, GitHub, Markdown, API interaction and version control.
+                </p>
+                <a href="https://github.com/prishajaggi/cse103-lab-LAB3"
+                   target="_blank" rel="noopener noreferrer">View Repository</a>
+            </div>
+
+            <div class="project">
+                <h3>Developer Portfolio Index</h3>
+                <p>
+                    My learning tracker, semester-wise roadmap and portfolio
+                    website, documenting my progress as a computer science student.
+                </p>
+                <a href="https://github.com/prishajaggi/developer-portfolio"
+                   target="_blank" rel="noopener noreferrer">View Repository</a>
+            </div>
+
+            <div class="project">
+                <h3>Sanketak — Road Safety Project</h3>
+                <p>
+                    A smart vehicle accident detection and emergency alert
+                    system exploring hardware-software integration and
+                    location-sharing functionality.
+                </p>
+                <p class="status">
+                    Academic project — development and testing in progress.
+                </p>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2>Technical Skills</h2>
+
+            <table>
+                <tr>
+                    <th>Area</th>
+                    <th>Skills</th>
+                    <th>Level</th>
+                </tr>
+                <tr>
+                    <td>Programming</td>
+                    <td>Python</td>
+                    <td>Beginner</td>
+                </tr>
+                <tr>
+                    <td>Web Development</td>
+                    <td>HTML, CSS, JavaScript</td>
+                    <td>Beginner</td>
+                </tr>
+                <tr>
+                    <td>Tools</td>
+                    <td>Linux, Bash, Git, GitHub</td>
+                    <td>Basic</td>
+                </tr>
+                <tr>
+                    <td>APIs</td>
+                    <td>REST APIs, JSON, Postman</td>
+                    <td>Basic</td>
+                </tr>
+            </table>
+        </section>
+
+        <section id="progress">
+            <h2>Coding Platform Progress</h2>
+
+            <h3>HackerRank</h3>
+            <p class="status">
+                Completed three introductory Python problems.
+                Python Basic Skill Test attempted; result pending.
+            </p>
+
+            <h3>LeetCode</h3>
+            <p class="status">
+                Attempted Two Sum and Palindrome Number.
+            </p>
+
+            <h3>freeCodeCamp</h3>
+            <p class="status">
+                Completed 11 steps in the Build a Curriculum Outline workshop.
+                Continuing the Responsive Web Design curriculum.
+            </p>
+        </section>
+
+        <section id="roadmap">
+            <h2>Learning Roadmap</h2>
+            <p>
+                My current focus is strengthening programming fundamentals,
+                learning data structures and algorithms, building practical
+                projects and gradually moving towards AI/ML development.
+            </p>
+            <p>
+                My six-semester roadmap outlines my learning goals, projects
+                and technical milestones through graduation.
+            </p>
+            <a href="https://github.com/prishajaggi/developer-portfolio/blob/main/LEARNING_ROADMAP.md"
+               target="_blank" rel="noopener noreferrer">
+                View My Learning Roadmap
+            </a>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>Find me on these platforms:</p>
+
+            <div class="contact-links">
+                <a href="https://github.com/prishajaggi"
+                   target="_blank" rel="noopener noreferrer">GitHub</a>
+
+                <a href="https://www.linkedin.com/in/prishajaggi/"
+                   target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Prisha Jaggi | Developer Portfolio</p>
+    </footer>
+
+</body>
+</html>
