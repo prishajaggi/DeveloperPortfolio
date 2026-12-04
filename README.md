@@ -35,6 +35,19 @@ Welcome to my DeveloperPortfolio repository. This project documents my learning 
 ## Assignment
 
 This repository contains my work for the four-question CSE103 DeveloperPortfolio assignment.
+
 ## Screenshots
 
+### Shell Scripting
+
 - [Backup Script Demonstration](Screenshots/backup_demo.png)
+
+### GitHub Profile
+
+- [GitHub Profile](Screenshots/github_profile.png)
+- [GitHub Profile and Pinned Repositories](Screenshots/github_profile_pinned.png)
+
+### LinkedIn Profile
+
+- [LinkedIn Profile](Screenshots/linkedin_profile.png)
+- [DeveloperPortfolio LinkedIn Project](Screenshots/linkedin_project.png)
